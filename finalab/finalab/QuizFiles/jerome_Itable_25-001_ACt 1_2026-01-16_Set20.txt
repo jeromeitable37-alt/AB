@@ -1,0 +1,9 @@
+CLI QUIZ RESULT
+======================================
+Name           : jerome Itable
+Student Number : 25-001
+Year Level     : ACt 1
+Subject        : Programming
+Score          : 5/20
+Date Taken     : 1/16/2026 10:47:07 AM
+======================================

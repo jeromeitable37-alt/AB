@@ -1,0 +1,154 @@
+Subject,Question,A,B,C,D,Answer
+Programming,It is an object-oriented programming language created by Microsoft that runs on the .NET Framework.,Javascript,C#,C++,Python,B
+Programming,What does IDE stand for?,,,,,Integrated Development Environment
+Programming,Variables are containers for storing data values. Which of the following stores values with two states: true or false?,string,Int,char,bool,D
+Programming,Variables are containers for storing data values. Which of the following stores single characters?,string,Int,char,bool,C
+Programming,"""Variables are containers for storing data values. Which of the following stores numbers with a fractional part, containing one or more decimals?""",long,Int,float,char,C
+Programming,What operator is used to assign a certain value to a variable?,-,==,=,( ),C
+Programming,What operator is used to declare that the variable x is equal to variable y?,-,==,=,( ),B
+Programming,What operator is used to declare that the variable x is greater than or equal to variable y?,>,<,>=,<=,C
+Programming,What is the purpose of the switch statement in C#?,To execute multiple loops.,To select one of many code blocks to execute based on a matching condition.,To iterate through a list of values.,To handle exceptions in the code.,B
+Programming,It executes a block of code as long as a specified condition is reached.,loop,const,switch,boolean,A
+Programming," ""In the IPO model, which part does a calculation belong to?""", Input,Output,Process,Storage,C
+Programming, Which C# keyword is used to define a constant value?, static,read only,final, const,D
+Programming,What is iteration based on?, Repetition,Storage,Input,Output,A
+Programming,Which loop is GUARANTEED to execute at least once?, for,while,foreach,do-while,D
+Programming,Which operator is used for equality comparison in C#?, =,==,!=,<=,B
+Programming,What is the PRIMARY purpose of a data structure?, To make programs longer,To store and organize data efficiently,To display output,To compile code,B
+Programming, Why are loops important in programming?,They increase file size,They reduce logic,They allow repeated execution of code efficiently,They prevent errors,C
+Programming,Which line contains a syntax error?, int x = 10;,"string s = ""Hello"";",Console.WriteLine(Hello);, bool isTrue = true;,C
+Programming," ""Identify the ERROR in the code:
+    string name = ""Ana"";
+   Console.WriteLine($""Hello, name"");""",Missing $, Incorrect variable type,Missing braces {}, Extra quotation mark,C
+Programming,What is the main purpose of an if–else statement?,To repeat code,To store data,To make decisions based on conditions,To handle errors,C
+Programming,"True or False: The if statement evaluates a condition, and if the condition is true, it executes the code block inside the if statement.",TRUE,FALSE,,,A
+Programming,True or False: C# provides only two structures for decision-making: the if statement and the else statement.,TRUE,FALSE,,,B
+Programming,True or False: The else if statement is used to evaluate multiple conditions when the initial if condition is false.,TRUE,FALSE,,,A
+Programming, True or False: A try-catch block is used to handle errors without letting the program crash.,TRUE,FALSE,,,A
+Programming,"True or False: In a try-catch structure, the try block contains the code that might cause an exception, and the catch block handles the exception.",TRUE,FALSE,,,A
+Programming, What type of loop evaluates its condition before executing the loop body and may not run even once?, do-while loop,for loop, while loop, foreach loop,C
+Programming, What control flow statement is used to immediately exit a loop?,continue, break,return, exit,B
+Programming,"What is the term for a loop where the condition never becomes false, causing the loop to run indefinitely?",,,,,Infinite Loop
+Programming,What type of loop guarantees that the code block will execute at least once even if the condition is false?,,,,, do-while loop
+Programming,A while loop is particularly useful when the number of iterations depends on what type of condition?,,,,,Dynamic condition
+Platform Technology, Which of the following is the right order of the Generation or Evolution of Computers,Transistor-Vacuum tubes-AI-IC’s-Microprocessor,Vacuum tubes-AI-Transistor-IC’s-Microprocessor,Vacuum tubes-Transistor-IC’s-Microprocessor-AI,Vacuum tubes-Transistor-Microprocessor-IC’s-AI,C
+Platform Technology,This generation marked marked the beginning of the electronic computing,Transistor,Vacuum Tubes,Integrated Circuits,Artificial Intelligence,B
+Platform Technology,"This generation aims to create machines that can perform tasks requiring human-like intelligence, such as learning, reasoning, and problem-solving.",Transistor,Vacuum Tubes,Integrated Circuits,Artificial Intelligence,D
+Platform Technology,This generation incorporated many transistors & electronic circuits on a single chip.,Transistor,Vacuum Tubes,Integrated Circuits,Artificial Intelligence,C
+Platform Technology,It is a program that controls the computer.,Operating System,Program,Memory,Software,A
+Platform Technology,It enables the user to issue commands to the computer by using visual objects instead of typing commands. ,,,,,Graphical User Interface (GUI)
+Platform Technology,Users interact with this by typing strings of characters at a prompt on the screen. ,,,,,Command Line Interface (CLI)
+Platform Technology,"All of the following are core components of Computer’s system units, expect:",Motherboard,Monitor,CPU,Power Supply,B
+Platform Technology,It provides pathways that support communication among the various electronic components,Bus Lines,Slots,Sockets,Chips,A
+Platform Technology, These are tiny circuit boards etched onto squares of silicon.,Bus Lines,Slots,Sockets,Chips,D
+Platform Technology, Which First generation of computers used____?, Vacuum Tubes, Ics, Transistors, ULSI,A
+Platform Technology,What is a computing platform?,A type of hardware only, A combination of hardware and software,A programming language, A website,B
+Platform Technology, Which language is commonly used for web platforms?,HTML, C, Assembly,COBOL,A
+Platform Technology,What is an operating system’s role in a platform?,Design hardware,Manage software and hardware,Create websites, Edit documents,B
+Platform Technology,Which platform is MOST secure for sensitive data?, Mobile,Public web,Server,Personal desktop,C
+Platform Technology,Why is data privacy critical in the IT era?,To reduce storage,To protect personal and sensitive information,To increase profits,To slow down systems,B
+Platform Technology,Which Tinkercad component limits electrical current?, LED,Battery,Resistor,Switch,C
+Platform Technology,Which programming concept is COMMON to VEX VR and Code.org?,Syntax typing,Block-based conditional logic,Text-based debugging,Database queries,B
+Platform Technology, Platform technologies like VEX VR and Tinkercad mainly help students to _____.,Memorize code,Learn programming concepts through simulation and practice,Avoid real-world applications,Focus only on theory,B
+Platform Technology,"Which concept is SHARED by VEX VR, Code.org, and Tinkercad simulations?",Database management, Visual block-based programming and logical flow,Text-based syntax memorization,Network configuration,B
+Platform Technology,Which platform is primarily used for developing and running mobile applications on Apple devices?,Windows,Android,iOS, Linux,C
+Platform Technology,Which operating system is open-source and commonly used on servers and embedded systems?,Windows,macOS,Linux,iOS,C
+Platform Technology,Which platform is mainly used for desktop applications and games on personal computers?,Android,Windows, iOS,Chrome OS,B
+Platform Technology, Which platform is developed by Google for smartphones and tablets?,iOS,Windows,Android,macOS,C
+Platform Technology,"Which platform is known for its strong integration of hardware and software, mainly used on Apple computers?",Linux,Windows,Android,macOS,D
+Platform Technology,True or False: Platform technologies include both hardware and software environments where applications run.,TRUE,FALSE,,,A
+Platform Technology,True or False: Android applications are primarily written using Swift.,TRUE,FALSE,,,B
+Platform Technology,True or False: Linux is considered an open-source platform technology.,TRUE,FALSE,,,A
+Platform Technology,True or False: Platform technologies do not affect how applications are developed or deployed.,TRUE,FALSE,,,B
+Platform Technology,"True or False: A platform can include an operating system, hardware, and development tools.",TRUE,FALSE,,,A
+Living in the IT Era," It is the technology required for information processing, in particular, the use of electronic computers, communication devices and software applications to convert, store, protect, process, transmit and retrieve information from anywhere, anytime.",,,,,ICT 
+Living in the IT Era,"It refers to the knowledge obtained from reading, investigation, study or research.",Information,Computer,Communication,Technology,A
+Living in the IT Era," It is an act of transmitting messages. It is a process whereby information is exchanged between individuals using symbols, signs or verbal interactions.",Information,Computer,Communication,Technology,C
+Living in the IT Era,"It refers to the tools and devices used to facilitate communication, spread information, and manage data.",Information,Computer,Communication,Technology,D
+Living in the IT Era, It is the standard markup language for Web pages.,CSS,HTML,XML,Sites,B
+Living in the IT Era,What defines this element: <p></p>,Headings,Paragraph,Comments,colors,B
+Living in the IT Era," It is an attribute used to add styles to an element, such as color, font, size, and more.",comments,style,links,div,B
+Living in the IT Era,What does HTML stand for?,,,,,HyperText Markup Language
+Living in the IT Era,"These are the physical, tangible parts of the computer. ",,,,,Hardware
+Living in the IT Era,The set of instructions that tells hardware what to do.,,,,,Software
+Living in the IT Era, What defines the IT era?,Manual systems, Digital and information-driven society, Agricultural tools, Mechanical processes,B
+Living in the IT Era,Which is a result of IT advancement?,Slower communication,Automation, Limited access to data,Paper-based systems,B
+Living in the IT Era,Which is an example of digital transformation?, Handwritten letters,Online banking,Typewriters,Manual filing,B
+Living in the IT Era,What is responsible digital citizenship?,Coding skill, Ethical and safe tech use,Social media popularity,Hacking,B
+Living in the IT Era,What does IT improve in business?, Delays, Efficiency, Costs, Errors,B
+Living in the IT Era,Living in the IT era requires balancing innovation with _____.,A. Ethics and responsibility,Speed only,Profit,Automation,A
+Living in the IT Era,Which IT trend uses machine learning?,AI systems,Word processing,File storage, Printing,A
+Living in the IT Era, Which CSS property controls the spacing inside an element?,margin,padding, border,spacing,B
+Living in the IT Era,Which HTML tag is used to group content for styling purposes?, <span>,<group>, <div>,<section>,C
+Living in the IT Era," In the digital age, CSS mainly helps improve _____.",Network speed,Hardware performance,User experience and visual design, File compression,C
+Living in the IT Era, Which of the following best describes the IT era?,A time focused on manual labor,A period dominated by agriculture,A time where digital technology and information systems are widely used,A period with no access to computers,C
+Living in the IT Era, Which technology allows people to communicate instantly across the world?,Typewriter,Postal mail,Internet,Fax machine,C
+Living in the IT Era,Which device is most commonly used to access online information today?,Radio, Smartphone,Typewriter,Calculator,B
+Living in the IT Era, What IT tool is mainly used for online meetings and virtual classes?,Spreadsheet software,Video conferencing platforms,Text editor,Antivirus software,B
+Living in the IT Era,Which of the following is an example of a digital service?,Printed newspaper, Online banking, Chalkboard,  Bulletin board,B
+Living in the IT Era,True or False: Living in the IT era means relying heavily on digital technologies in daily life.,TRUE,FALSE,,,A
+Living in the IT Era,True or False: Information technology has no impact on education and learning.,TRUE,FALSE,,,B
+Living in the IT Era,True or False: Social media is an example of an IT-based platform for communication.,TRUE,FALSE,,,A
+Living in the IT Era,True or False: The IT era limits access to information for most people.,TRUE,FALSE,,,B
+Living in the IT Era,True or False: Digital literacy is important for individuals living in the IT era.,TRUE,FALSE,,,A
+Math Applications,It is the technique to represent and work with numbers. ,Number System,Mathematics,Computation,abacus,A
+Math Applications,It has a base 10 number system having 10 digits from 0-9,Binary,Decimal,Octal,Hexadecimal,B
+Math Applications,It has a base-2 number system and a method representing numbers that counts by using combinations of only 2 numerals: 0 and 1,Binary,Decimal,Octal,Hexadecimal,A
+Math Applications,It is another type of computer and digital numbering system which uses the Base-8 system.,Binary,Decimal,Octal,Hexadecimal,C
+Math Applications,"It is a base-16 system used heavily in computing for its compact representation of binary data, using digits 0-9 and letters A-F (representing 10-15)",Binary,Decimal,Octal,Hexadecimal,D
+Math Applications,It is commonly used for compactly representing binary data like memory addresses and colors.,Binary,Decimal,Octal,Hexadecimal,D
+Math Applications,It is primarily used in computers because electronics easily represent its two states (on/off),Binary,Decimal,Octal,Hexadecimal,A
+Math Applications,Convert this decimal number into binary. 10 base 10  ?      .,1110,1100,1010,1001,C
+Math Applications,Convert this decimal number into octal. 15 base 10  ?      .,19,17,21,15,B
+Math Applications,Convert this decimal number into hexadecimal. 25 base 10  ?      .,19,32,22,18,A
+Math Applications,Which math concept is used in conditions?,Geometry,Logic,Calculus,Statistics,B
+Math Applications,What does Boolean logic use?,Numbers only,True or False,Letters,Symbols only,B
+Math Applications,What does modulus (%) return?, Quotient,Remainder,Sum,Difference,B
+Math Applications, Which number system is used by computers?,Decimal, Binary, Roman,Hexadecimal only,B
+Math Applications,What is the base of the binary number system?,2,8,10,16,A
+Math Applications,Which digits are VALID in the octal number system?,  0–7,0–8,0–9,0–15,A
+Math Applications,What is the decimal equivalent of the octal number 52??,40,41,42,43,C
+Math Applications,Which binary number is equivalent to the hexadecimal number 9???,1000,1001,1010,1111,B
+Math Applications,What is the hexadecimal equivalent of the decimal number 255???,FF,EE,1FF,100,A
+Math Applications,Why are number systems important in computing?,They improve screen resolution,Computers understand only binary data,They replace programming languages,They reduce file size,B
+Math Applications,Which number system uses only the digits 0 and 1?,Decimal,Octal,Binary,Hexadecimal,C
+Math Applications,Which number system is also known as Base-8?,Binary,Decimal,Hexadecimal,Octal,D
+Math Applications,What is the base of the decimal number system?,2,8,10,16,C
+Math Applications,Which number system uses digits 0 to 9?,Binary,Octal,Decimal,Hexadecimal,C
+Math Applications,Which number system is commonly used in computer memory addresses?,Decimal,Binary,Octal, Hexadecimal,D
+Math Applications,True or False: The decimal number system is a positional value system.,TRUE,FALSE,,A,
+Math Applications,"True or False: In binary addition, 1 + 1 equals 10.",TRUE,FALSE,,A,
+Math Applications,True or False: Octal numbers use digits from 0 to 9.,TRUE,FALSE,,B,
+Math Applications,True or False: Binary subtraction uses borrowing based on base 2 instead of base 10.,TRUE,FALSE,,A,
+Math Applications,"True or False: In binary multiplication, the only non-zero product is 1 × 1 = 1.",TRUE,FALSE,,A,
+Introduction to Computing, These three are the components of computer which are also referred to as the holy trinity of computers:,"motherboards, processors, and memory","motherboard, cpu, and memory","motherboards, processors, and bios","motherboards, processors, and ram",A
+Introduction to Computing, It is the most important component in the computer because it connects all the other components.,processor/ CPU,chips ,motherboard,memory,C
+Introduction to Computing,It is considered as the “brain” of the computer,processor/ CPU,chips,motherboard,memory,A
+Introduction to Computing," Memory has two types, which store data permanently? ",,,,, RAM
+Introduction to Computing,"Memory has two types, which of them has a static memory?",,,,,ROM
+Introduction to Computing,This type of Storage devices has no moving parts,HHD,SSD,SDD,HDD,B
+Introduction to Computing, This type of Storage device is used for permanent storage and quick access.,HHD,SSD,SDD,HDD,D
+Introduction to Computing, It is a subset of the motherboard's chipset that manages high-speed peripheral communications and is also responsible primarily for communication with integrated video and processor-to-memory communications.,Northbridge,Eastbridge,Westbridge,Southbridge,A
+Introduction to Computing,It is a subset of the motherboard’s chipset that is responsible for providing support to the onboard slower peripherals.,Northbridge,Eastbridge,Westbridge,Southbridge,D
+Introduction to Computing,"It is the expansion card you put into a computer to allow the computer to display output
+on some kind of monitor and is responsible for converting the data sent to it by the CPU into the pixels, addresses, and other items required for display.",Audio Cards,Video Cards,Network Cards ,Modems,B
+Introduction to Computing,What part of the computer is considered the “brain”?,RAM,Hard Drive,CPU,Monitor,C
+Introduction to Computing,Which of the following is an input device?,Printer,Speaker,Keyboard,Monitor,C
+Introduction to Computing,What does RAM stand for?,Read Access Memory, Random Access Memory, Ready Application Memory,Rapid Access Machine,B
+Introduction to Computing,Which is an example of application software?,Windows, Linux,Microsoft Word,BIOS,C
+Introduction to Computing,What does GUI stand for?,General User Interface, Graphical User Interface,Global User Interaction,Graphical Unit Interface,B
+Introduction to Computing,What is a peripheral device?, CPU,Motherboard,External hardware device,Operating system,C
+Introduction to Computing,Which unit measures CPU speed?,Bytes,Hertz,Pixels,Volts,B
+Introduction to Computing,Which of the following is system software?,Excel,Photoshop,Android OS,Chrome,C
+Introduction to Computing,True or False: A computer is an electronic device that processes data.,TRUE,FALSE,,,A
+Introduction to Computing," In which year was the first electronic digital computer, the prototype assembled by John Atanasoff and Clifford Berry, completed?",,,,,1942
+Introduction to Computing,What type of technology characterized the first generation of computers (1940-1956)? ,,,,,Vacuum tubes
+Introduction to Computing,Which computer developed in 1951 was the first to be delivered to a business client (the U.S. Census Bureau)?,,,,, UNIVAC
+Introduction to Computing," In what year was the microprocessor, such as the Intel 4004 chip, introduced, marking the start of the fourth generation of computers?",,,,,1971
+Introduction to Computing,Which pioneering mathematician and daughter of poet Lord Byron is credited with creating the first computer program for the Analytical Engine in 1843?,,,,,"Answer: Ada Byron, Lady"
+Introduction to Computing,"Which of the following is considered the ""brain"" of the computer, responsible for performing all computations? ",Motherboard ,Central Processing Unit (CPU) ,RAM,Power Supply,B
+Introduction to Computing, What type of port is used to connect a mouse to the computer? ,USB port ,PS/2 port (green) ,VGA port ,Parallel port ,B
+Introduction to Computing,Which component connects all the devices within a computer and links them together?     ,Power supply , Hard Drive ,Motherboard ,CPU,C
+Introduction to Computing,What do you call for tangible parts of a computer? ,Software,Hardware ,Data , Operating System ,B
+Introduction to Computing, What device is responsible for converting digital signals into images on the monitor?, RAM ,CPU , Graphics Card ,Hard Drive ,C
+Introduction to Computing,True Or False: Computers can only be used for calculations.,TRUE,FALSE,,,B

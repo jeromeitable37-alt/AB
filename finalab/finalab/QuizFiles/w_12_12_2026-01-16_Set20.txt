@@ -1,0 +1,9 @@
+CLI QUIZ RESULT
+======================================
+Name           : w
+Student Number : 12
+Year Level     : 12
+Subject        : Programming
+Score          : 3/20
+Date Taken     : 1/16/2026 8:37:48 PM
+======================================

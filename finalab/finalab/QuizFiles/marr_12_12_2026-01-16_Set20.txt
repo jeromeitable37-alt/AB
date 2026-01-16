@@ -1,0 +1,9 @@
+CLI QUIZ RESULT
+======================================
+Name           : marr
+Student Number : 12
+Year Level     : 12
+Subject        : Programming
+Score          : 4/20
+Date Taken     : 1/16/2026 8:44:28 PM
+======================================

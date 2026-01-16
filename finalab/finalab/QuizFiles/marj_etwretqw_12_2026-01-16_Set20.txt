@@ -1,0 +1,9 @@
+CLI QUIZ RESULT
+======================================
+Name           : marj
+Student Number : etwretqw
+Year Level     : 12
+Subject        : Programming
+Score          : 6/20
+Date Taken     : 1/16/2026 8:05:33 PM
+======================================

@@ -1,0 +1,9 @@
+CLI QUIZ RESULT
+======================================
+Name           : jerome
+Student Number : 25-001s
+Year Level     : Act1
+Subject        : Programming
+Score          : 5/20
+Date Taken     : 1/13/2026 4:28:10 PM
+======================================

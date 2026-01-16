@@ -1,0 +1,9 @@
+CLI QUIZ RESULT
+======================================
+Name           : marjj
+Student Number : 21
+Year Level     : 12
+Subject        : Programming
+Score          : 2/20
+Date Taken     : 1/16/2026 8:34:07 PM
+======================================

@@ -1,0 +1,9 @@
+CLI QUIZ RESULT
+======================================
+Name           : majjjjjj
+Student Number : 12
+Year Level     : 21
+Subject        : Programming
+Score          : 7/20
+Date Taken     : 1/16/2026 8:47:44 PM
+======================================

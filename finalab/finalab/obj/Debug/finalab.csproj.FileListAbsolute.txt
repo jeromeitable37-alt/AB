@@ -1,0 +1,8 @@
+C:\Users\Itabl\OneDrive\Documents\finalab\finalab\bin\Debug\finalab.exe.config
+C:\Users\Itabl\OneDrive\Documents\finalab\finalab\bin\Debug\finalab.exe
+C:\Users\Itabl\OneDrive\Documents\finalab\finalab\bin\Debug\finalab.pdb
+C:\Users\Itabl\OneDrive\Documents\finalab\finalab\obj\Debug\finalab.csproj.AssemblyReference.cache
+C:\Users\Itabl\OneDrive\Documents\finalab\finalab\obj\Debug\finalab.csproj.CoreCompileInputs.cache
+C:\Users\Itabl\OneDrive\Documents\finalab\finalab\obj\Debug\finalab.exe
+C:\Users\Itabl\OneDrive\Documents\finalab\finalab\obj\Debug\finalab.pdb
+C:\Users\Itabl\OneDrive\Documents\finalab\finalab\obj\Debug\finalab.exe.config

@@ -1,0 +1,9 @@
+CLI QUIZ RESULT
+======================================
+Name           : Cielo
+Student Number : 25-004s
+Year Level     : act1
+Subject        : Platform Technology
+Score          : 0/20
+Date Taken     : 1/16/2026 9:01:54 PM
+======================================

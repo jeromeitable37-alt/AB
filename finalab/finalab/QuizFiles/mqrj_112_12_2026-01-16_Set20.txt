@@ -1,0 +1,9 @@
+CLI QUIZ RESULT
+======================================
+Name           : mqrj
+Student Number : 112
+Year Level     : 12
+Subject        : Programming
+Score          : 3/20
+Date Taken     : 1/16/2026 8:42:06 PM
+======================================

@@ -1,0 +1,9 @@
+CLI QUIZ RESULT
+======================================
+Name           : jerome
+Student Number : 12
+Year Level     : 12
+Subject        : Programming
+Score          : 4/20
+Date Taken     : 1/13/2026 10:35:08 PM
+======================================
